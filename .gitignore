@@ -1,0 +1,12 @@
+# Environment secrets
+.env
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Local data
+data/state.json
